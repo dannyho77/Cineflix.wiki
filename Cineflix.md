@@ -11,7 +11,7 @@ Cineflix, a Netflix clone, aims to give you access to best-in-class TV shows, mo
 - Users can't use certain features without logging in (saving movies to their collection)
 
 3. Display Videos (03/[-]/2021, [-] day(s))
-- The main page will list all available movies--with a featured movie's trailer playing automatically on render
+- The user homepage page will list all available movies--with a featured movie's trailer playing automatically on render
 - Movie lists will be separated/categorized by genre
 - Hovering over a movie will make its thumbnail larger
 
