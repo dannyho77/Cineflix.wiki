@@ -6,9 +6,7 @@
 * * MovieIndex
 * /movies/:movieId
 * * MovieShow
-* /genres/:genreId
+* /movies/:genre
 * * GenreShow
-* /users/:userId
-* * UserShow
-* /users/:userId/savedMovies
+* movies/savedMovies
 * * SavedMoviesShow
