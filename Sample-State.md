@@ -1,6 +1,6 @@
 {  
-    entities: {  
-        movies: {  
+- entities: {  
+        - movies: {  
             1: {  
             id: 1,  
             title: "Parasite",  
@@ -14,7 +14,7 @@
            description: "The film follows the surf and skateboarding trends that originated in Venice, California during the 1970's."  
        },  
      },  
-     users: {  
+        - users: {  
        7: {  
          id: 7,  
          email: "redvelvetirene@gmail.com"        
@@ -24,41 +24,37 @@
          email: "mamamoosolar@gmail.com"  
        }  
      },  
-     genres: {  
+        - genres: {  
+       1: {  
+         id: 1,  
+         genre: "comedy",  
+         movie_id: 3   
+       },
        2: {  
          id: 2,  
-         genre: "",  
-         movie_id:   
+         genre: "drama",  
+         movie_id: 2   
        },  
        3: {  
          id: 3,  
-         genre: "",  
-         movie_id:   
+         genre: "thriller",  
+         movie_id: 1 
        },  
        4: {  
          id: 4,  
-         genre: "",  
-         movie_id:   
+         genre: "romance",  
+         movie_id: 4   
        },  
        5: {  
          id: 5,  
-         genre: "",  
-         movie_id:   
-       },  
-       6: {  
-         id: 6,  
-         genre: "",  
-         movie_id:   
-       },  
-       7: {  
-         id: 7,  
-         genre: "",  
-         movie_id:   
+         genre: "action",  
+         movie_id: 5   
+       }    
        }  
-     }  
+       }   
    },  
-   errors: {  
+- errors: {  
      login: ["Incorrect username or password"],  
    },  
-   session: { currentUserId: 7 }  
+- session: { currentUserId: 7 }  
  }  
