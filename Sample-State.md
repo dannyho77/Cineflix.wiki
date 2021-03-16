@@ -24,13 +24,6 @@
         email: "mamamoosolar@gmail.com"
       }
     },
-    saved_movies: {
-      1: {
-        id: 1,
-        genre: "",
-        movie_id: 
-      }
-    },
     genres: {
       2: {
         id: 2,
