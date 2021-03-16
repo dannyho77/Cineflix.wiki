@@ -1,5 +1,3 @@
-Welcome to the Cineflix wiki!
-
 Cineflix, a Netflix clone, aims to give you access to best-in-class TV shows, movies and documentaries--all streaming online.
 
 
