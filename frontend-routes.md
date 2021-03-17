@@ -1,12 +1,15 @@
 * /
-* * login/session form
+* * homepage with input form (email) to go to signup page
 * /signup
-* * session form
+* * new user form
+*signin
+* * login/session form
 * /movies
 * * MovieIndex
 * /movies/:movieId
 * * MovieShow
 * /movies/:genre
-* * GenreShow
-* movies/savedMovies
-* * SavedMoviesShow
+* * Show movies in a specific genre
+* movies/myList
+* * MovieIndex for a user's saved movies
+
