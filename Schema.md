@@ -20,16 +20,14 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|title|string|not null, indexed|
-|description|text|not null, indexed|
+|title|string|not null|
+|year|integer|not null|
+|description|text|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on title
-* index on description, unique: true
 
-
-## saved_movies
+## my_list
 
 |column name|data type|details|
 |-----------|---------|-------|
@@ -39,9 +37,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on id, unique: true
-* index on user_id, unique: true
-* index on movie_id, unique: true
+* index on user_id AND movie_id unique: true
 
 
 ## genres
@@ -50,10 +46,19 @@
 |-----------|---------|-------|
 |id|integer|not null, primary key|
 |genre|string|not null, indexed|
-|movie_id|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* index on id, unique: true
-* index on genre, unique: true
-* index on movie_id, unique: true
+
+## movie_genres
+
+|column name|data type|details|
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|movie_id|integer|not null, indexed|
+|genre_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on movie_id
+* index on genre_id
