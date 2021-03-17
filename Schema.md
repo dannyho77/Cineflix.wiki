@@ -27,7 +27,7 @@
 |updated_at|datetime|not null|
 
 
-## my_list
+## my_lists
 
 |column name|data type|details|
 |-----------|---------|-------|
