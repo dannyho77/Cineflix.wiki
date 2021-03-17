@@ -1,14 +1,24 @@
 ``` js
 {  
     entities: {  
+        users: {  
+           7: {  
+               id: 7,  
+               email: "redvelvetirene@gmail.com"        
+           },  
+           23: {  
+               id: 23,  
+               email: "mamamoosolar@gmail.com"  
+           }  
+        },  
         movies: {  
-            1: {  
-            id: 1,  
-            title: "Parasite",  
-            year: 2019,   
-            description: "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
-            image_url: "",
-            video_url: ""
+           1: {  
+           id: 1,  
+           title: "Parasite",  
+           year: 2019,   
+           description: "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+           image_url: "",
+           video_url: ""
            },  
            2: {  
            id: 2,  
@@ -19,15 +29,11 @@
            video_url: ""  
            },  
        },  
-       users: {  
-           7: {  
-               id: 7,  
-               email: "redvelvetirene@gmail.com"        
-           },  
-           23: {  
-               id: 23,  
-               email: "mamamoosolar@gmail.com"  
-           }  
+       my_lists: {  
+           1: {  
+               user_id: 1,  
+               movie_id: 1        
+           },   
        },  
        genres: {  
            1: {  
@@ -55,7 +61,13 @@
               genre: "action",  
               movie_id: 5   
            }
-        }      
+        },
+        movie_genres: {  
+           1: {  
+               movie_id: 1,  
+               genre_id: [1, 3]        
+           },   
+        },      
     },  
     errors: {  
         login: ["Incorrect username or password"],  
