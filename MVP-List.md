@@ -1,25 +1,27 @@
-Cineflix, a Netflix clone, aims to give you access to best-in-class TV shows, movies and documentaries--all streaming online.
+_Cineflix, a Netflix clone, aims to give you access to best-in-class TV shows, movies and documentaries--all streaming online._
 
 
-1. Hosting on Heroku (03/[-]/2021)
+### Hosting on Heroku (1 days(s))
 
-2. New account creation, login, and guest/demo login (03/[-]/2021, [-] day(s))
+### New account creation, login, and guest/demo login (3 days(s))
 - Users can sign up, sign in and log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (saving movies to their collection)
 
-3. Display Videos (03/[-]/2021, [-] day(s))
-- The user homepage page will list all available movies--with a featured movie's trailer playing automatically on render
-- Movie lists will be separated/categorized by genre
-- Hovering over a movie will make its thumbnail larger
+### Display Videos (3 days(s))
+- A featured movie's trailer will play automatically at top
+- The user homepage page will display all available movies with a thumbnail link, in separate carousels
+- Hovering over a movie will make its thumbnail larger and autoplay such movie's trailer in the thumbnail
 
-4. Genres (03/[-]/2021, [-] day(s))
-- Movies are organized by genre, and users can look through movies belonging to a specific genre
+### Genres (2 days(s))
+- Movies are organized by genre
+- Users can look through movies belonging to a specific genre
 
-5. Search (03/[-]/2021, [-] day(s))
-- Users can search for movies through text to see that movie's profile/information
+### Search (2 days(s))
+- Users can search for movies to see that movie's profile/information
 
-6. MyList(CRUD) (03/[-]/2021, [-] day(s))
-- Logged in users can save movies to a personal collection to watch later/watch again
+### MyList(CRUD) (2 days(s))
+- Users can save movies to a personal collection to watch later/watch again
+- Users can delete movies from their personal collection
 
-7. Production README (03/[-]/2021, [-] day(s))
+### Production README (1 days(s))
