@@ -31,6 +31,7 @@
        },  
        my_lists: {  
            1: {  
+               id: 1,
                user_id: 1,  
                movie_id: 1        
            },   
@@ -64,6 +65,7 @@
         },
         movie_genres: {  
            1: {  
+               id: 1,
                movie_id: 1,  
                genre_id: [1, 3]        
            },   
